@@ -8,6 +8,7 @@ import TeamPage from './pages/TeamPage'
 import AwardsPage from './pages/AwardsPage'
 import OutreachPage from './pages/OutreachPage'
 import MediaPage from './pages/MediaPage'
+import RobotPage from './pages/RobotPage'
 import SponsorsPage from './pages/SponsorsPage'
 import ContactPage from './pages/ContactPage'
 import NotFound from './pages/NotFound'
@@ -50,6 +51,7 @@ export default function App() {
           <Route path="/team" element={<TeamPage />} />
           <Route path="/awards" element={<AwardsPage />} />
           <Route path="/outreach" element={<OutreachPage />} />
+          <Route path="/robot" element={<RobotPage />} />
           <Route path="/media" element={<MediaPage />} />
           <Route path="/sponsors" element={<SponsorsPage />} />
           <Route path="/contact" element={<ContactPage />} />
