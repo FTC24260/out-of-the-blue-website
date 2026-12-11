@@ -37,10 +37,10 @@ export const TEAM = {
 export const CONTACT = {
   // TODO: confirm the team's public contact email.
   email: 'team24260@biome-robotics.org', // PLACEHOLDER
-  // Pulled from .env (VITE_DONATE_URL). Falls back to the Biome donate page.
-  // TODO: set VITE_DONATE_URL in .env to the real donation link.
+  // Team PayPal. VITE_DONATE_URL in .env can override it if ever needed.
   donateUrl:
-    import.meta.env.VITE_DONATE_URL || 'https://www.biome-robotics.org/donate',
+    import.meta.env.VITE_DONATE_URL ||
+    'https://www.paypal.com/paypalme/outoftheblue24260',
   // Pulled from .env (VITE_CONTACT_ENDPOINT). Empty => demo mode (no real send).
   // TODO: set VITE_CONTACT_ENDPOINT in .env (Web3Forms key or Formspree URL).
   formEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT || '',
