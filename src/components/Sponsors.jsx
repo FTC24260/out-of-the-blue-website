@@ -46,7 +46,6 @@ export default function Sponsors({ withHeading = false }) {
             </p>
           </div>
           <div className="flex shrink-0 gap-3">
-            {/* TODO: set VITE_DONATE_URL in .env to the real donation link. */}
             <a
               href={CONTACT.donateUrl}
               target="_blank"
