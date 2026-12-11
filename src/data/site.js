@@ -31,16 +31,6 @@ export const TEAM = {
   },
 }
 
-/* --- Robot 3D model -------------------------------------------------------
-   Public share link from Fusion (Share > Public link). The embed URL is the
-   same share id on /shares/public/ with ?mode=embed, which is what Fusion's
-   own "Embed" code uses. To show a new robot, paste the new share id. */
-const ROBOT_SHARE_ID = 'SH0b002QT4f665d759cffde40484239d2732'
-export const ROBOT_MODEL = {
-  embedUrl: `https://students88736.autodesk360.com/shares/public/${ROBOT_SHARE_ID}?mode=embed`,
-  viewUrl: `https://students88736.autodesk360.com/g/shares/${ROBOT_SHARE_ID}`,
-}
-
 /* --- Contact / links ------------------------------------------------------
    TODO: Replace the placeholder email + social URLs with the team's real
    channels once confirmed. Placeholders are clearly labeled. */
@@ -90,7 +80,6 @@ export const NAV_LINKS = [
   { to: '/team', label: 'Team' },
   { to: '/awards', label: 'Awards' },
   { to: '/outreach', label: 'Outreach' },
-  { to: '/robot', label: 'Robot' },
   { to: '/media', label: 'Media' },
   { to: '/sponsors', label: 'Sponsors' },
   { to: '/contact', label: 'Contact' },
